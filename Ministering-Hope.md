@@ -1,4 +1,3 @@
-# Ministering Hope  
 *Resident & Activity Management System*
 
 ---
