@@ -1,21 +1,36 @@
-# Ministering Hope: Resident and Ministry Management System
+# Ministering Hope  
+*A Jail Ministry Resident & Activity Management System*
 
-## Project Overview
+---
 
-**Ministering Hope** is a specialized web application designed to manage and track interactions with residents in state and county jail facilities.
+## 📖 Overview
+**Ministering Hope** is a web-based application designed to manage residents, ministry activities, and reporting across state and county jails.  
+The system enforces a strict role-based data hierarchy to ensure appropriate access levels:  
 
-The core purpose of this system is to provide secure, role-based access to sensitive resident data while enabling **Ministers** and **Clerks** to log attendance and detailed notes from meetings. This system strictly enforces an administrative hierarchy (Super Admin > District Admin > Branch Clerk) to ensure that users only interact with data (residents, housing, facilities) relevant to their specific assignment.
+- **Super Admin**: Manages all data globally. Full CRUD access across all functions.  
+- **District Admin**: Manages data for their assigned District and all Branches within it.  
+- **Branch Clerk (Leadership)**: Manages resident and activity data specific to their Branch.  
+- **Minister**: Records attendance and notes for Residents in their assigned Branch.  
 
-This Wiki serves as the single source of truth for all project requirements and development documentation.
+All users have access to shared menus: **Home, Reports, Resources, Facility Info**.  
 
-## Project Epics (EP)
+---
 
-The entire scope of the project is broken down into five major Epics. Click on any Epic title to view its full description and the list of related features and user stories (US).
+## 📂 Backlog Structure
+The backlog is organized into **Epics → Features → User Stories**.  
+- **Epic** = High-level business capability.  
+- **Feature** = Specific functional area under an Epic.  
+- **User Story** = Detailed requirement in "As a [role], I want [goal], so that [reason]" format.  
 
-| Epic ID | Title | Description | Status | Link | 
-| ----- | ----- | ----- | ----- | ----- | 
-| **EP1** | **Secure User & Role-Based Access** | Establishes the core security model, including Login, password management, and the creation/assignment of all user roles with their specific data hierarchies. | In Progress | [[EP1: Secure User & Role-Based Access]] | 
-| **EP2** | **Ministry Operations & Attendance Tracking** | Covers the primary function of the system: allowing Ministers and staff to efficiently record time, notes, and the type of engagement during visits with assigned residents. | To Do | [[EP2: Ministry Operations & Attendance Tracking]] | 
-| **EP3** | **Centralized Resident Data Management** | Focuses on the administrative maintenance of resident profiles, including creation, search, detailed view, updates, and the process for resolving **Orphaned Resident Records**. | To Do | [[EP3: Centralized Resident Data Management]] | 
-| **EP4** | **Hierarchical Administrative Data Management** | Defines the CRUD capabilities for all organizational entities: Housing, Facilities, Districts, and Branches, ensuring all actions are restricted by the user's assigned scope. | To Do | [[EP4: Hierarchical Administrative Data Management]] | 
-| **EP5** | **Reporting, Resources, and Information** | Covers all read-only, informational features, including defining, generating, and displaying necessary operational reports, and managing static content like external resources and Facility Info pages. | To Do | [[EP5: Reporting, Resources, and Information]] |
+Numbering follows the format:  
+`Epic.Feature.UserStory` (e.g., `1.1.2` = Epic 1, Feature 1.1, User Story 2).  
+
+---
+
+# 🚀 Epics
+
+- [**Epic 1: User and Role Management**](./Epic-1-User-and-Role-Management)  
+- [**Epic 2: Resident Management**](./Epic-2-Resident-Management)  
+- [**Epic 3: Attendance and Ministry Activity Logging**](./Epic-3-Attendance-and-Ministry-Activity-Logging)  
+- [**Epic 4: Reports and Analytics**](./Epic-4-Reports-and-Analytics)  
+- [**Epic 5: Resources and Facility Information**](./Epi)
