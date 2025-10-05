@@ -24,5 +24,5 @@ By combining administrative tools and ministry activity tracking, *Ministering H
 | [E1 – User and Role Management](./E1-User-and-Role-Management.md) | Manage users, roles, and access hierarchy across Super Admin, District, Branch, and Minister levels. |
 | [E2 – Resident and Facility Management](./E2-Resident-and-Facility-Management.md) | Maintain records of residents, facilities, and their branch or district affiliations. |
 | [E3 – Ministry Activity Management](./E3-Ministry-Activity-Management.md) | Track attendance, visits, and notes for all ministry interactions with residents. |
-| [E4 – Reports and Analytics](./E4-Reports-and-Analytics.md) | Generate detailed and summary reports for ministry data, attendance, and reentry progress. |
+| [E4 – Reports and Analytics](./E4-Reports-and-Analytics) | Generate detailed and summary reports for ministry data, attendance, and reentry progress. |
 | [E5 – Resources, Communication, and Home Dashboard](./E5-Resources-Communication-and-Home-Dashboard.md) | Provide shared dashboards, facility info, and ministry resources accessible to all users. |
