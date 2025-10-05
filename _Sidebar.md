@@ -1,4 +1,4 @@
-### [Home (Ministering Hope)](./Ministering_Hope)  
+### [Home (Ministering Hope)](./Ministering-Hope)  
 
 - [**Epic 1: User and Role Management**](./Epic-1-User-and-Role-Management)  
 - [**Epic 2: Resident Management**](./Epic-2-Resident-Management)  

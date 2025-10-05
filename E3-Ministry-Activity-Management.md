@@ -19,9 +19,9 @@ This epic ensures:
 
 | Feature ID | Feature Title | Description |
 |-------------|----------------|--------------|
-| [E3F1 – Attendance Tracking](./E3F1-Attendance-Tracking.md) | Allows Ministers and Branch Clerks to record attendance for residents during ministry sessions. Supports both manual and bulk entry with validation against assigned branches. |
-| [E3F2 – Minister Visit and Notes Entry](./E3F2-Minister-Visit-and-Notes-Entry.md) | Enables Ministers to log visit details, resident interactions, and spiritual notes, which can be reviewed by Branch Clerks and District Admins. |
-| [E3F3 – Ministry Scheduling and Assignment](./E3F3-Ministry-Scheduling-and-Assignment.md) | Provides tools for assigning ministers to facilities or residents, managing visit schedules, and tracking completion status. |
+| [E3F1 – Attendance Tracking](./E3F1-Attendance-Tracking) | Allows Ministers and Branch Clerks to record attendance for residents during ministry sessions. Supports both manual and bulk entry with validation against assigned branches. |
+| [E3F2 – Minister Visit and Notes Entry](./E3F2-Minister-Visit-and-Notes-Entry) | Enables Ministers to log visit details, resident interactions, and spiritual notes, which can be reviewed by Branch Clerks and District Admins. |
+| [E3F3 – Ministry Scheduling and Assignment](./E3F3-Ministry-Scheduling-and-Assignment) | Provides tools for assigning ministers to facilities or residents, managing visit schedules, and tracking completion status. |
 
 ---
 
@@ -35,4 +35,4 @@ This epic ensures:
 ---
 
 ### 🔗 Navigation
-- [← Back to Ministering Hope](./Ministering-Hope.md)
+- [← Back to Ministering Hope](./Ministering-Hope)

@@ -17,9 +17,9 @@ All user-related actions follow strict validation and audit tracking to maintain
 
 | Feature ID | Feature Title | Description |
 |-------------|----------------|--------------|
-| [E1F1 – Create and Manage Users](./E1F1-Create-and-Manage-Users.md) | Allows admins to create, edit, deactivate, or reset user accounts with assigned roles and districts/branches. |
-| [E1F2 – Role-Based Access Control](./E1F2-Role-Based-Access-Control.md) | Defines and enforces data access permissions based on role hierarchy (Super Admin → District Admin → Branch Clerk → Minister). |
-| [E1F3 – District and Branch Assignments](./E1F3-District-and-Branch-Assignments.md) | Enables mapping of users to specific Districts and Branches, ensuring visibility and CRUD access only within their scope. |
+| [E1F1 – Create and Manage Users](./E1F1-Create-and-Manage-Users) | Allows admins to create, edit, deactivate, or reset user accounts with assigned roles and districts/branches. |
+| [E1F2 – Role-Based Access Control](./E1F2-Role-Based-Access-Control) | Defines and enforces data access permissions based on role hierarchy (Super Admin → District Admin → Branch Clerk → Minister). |
+| [E1F3 – District and Branch Assignments](./E1F3-District-and-Branch-Assignments) | Enables mapping of users to specific Districts and Branches, ensuring visibility and CRUD access only within their scope. |
 
 ---
 
@@ -32,4 +32,4 @@ All user-related actions follow strict validation and audit tracking to maintain
 ---
 
 ### 🔗 Navigation
-- [← Back to Ministering Hope](./Ministering-Hope.md)
+- [← Back to Ministering Hope](./Ministering-Hope)
