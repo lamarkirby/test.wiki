@@ -8,7 +8,7 @@ The Ministering Hope project is a faith-centered initiative designed to help Chu
 
 [Meeting Notes](./Notes)
 
-[Question for AZ Districts](./Az-Question)
+[Question for AZ Districts](./Questions-for-AZ-Team)
 
 [AI Prompt](AI-Prompts)
 
