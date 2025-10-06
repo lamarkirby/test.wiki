@@ -1,7 +1,23 @@
-### [Home (Ministering Hope)](./Ministering-Hope)  
+# 🌿 Ministering Hope
 
-- [E1 – User and Role Management](./E1-User-and-Role-Management) 
-- [E2 – Resident and Facility Management](./E2-Resident-and-Facility-Management)   
-- [E3 – Ministry Activity Management](./E3-Ministry-Activity-Management)
-- [E4 – Reports and Analytics](./E4-Reports-and-Analytics) 
-- [E5 – Resources, Communication, and Home Dashboard](./E5-Resources-Communication-and-Home-Dashboard)
+## 📖 Overview
+- [Project Overview](./Ministering-Hope)
+- [Conventions](./Conventions)
+- [Prompt Template](./Ministering-Hope-Prompt)
+
+---
+
+## 🚀 Epics
+- [E1 - WebApp](./E1-WebApp/E1-WebApp)
+- [E2 - Utilities](./E2-Utilities/E2-Utilities)
+
+---
+
+## 🧩 Supporting Docs
+- [Glossary](./Glossary)
+- [Architecture Notes](./Architecture)
+- [Deployment Guide](./Deployment)
+
+---
+
+### 🏠 Return to [Home](./Ministering-Hope)

@@ -14,8 +14,8 @@ Each Epic contains related **Features** and **User Stories** that describe the c
 
 ## 🧩 Epics
 
-1. [E1-WebApp](E1-WebApp) – Core application interface for residents, volunteers, and administrators.  
-2. [E2-Utilities](E2-Utilities) – Background automation, data imports, web scraping, and communication services.  
+1. [E1-WebApp](./E1-WebApp/E1-WebApp) – Core application interface for residents, volunteers, and administrators.  
+2. [E2-Utilities](./E2-Utilities/E2-Utilities) – Background automation, data imports, web scraping, and communication services.  
 
 ---
 
