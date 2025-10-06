@@ -12,4 +12,14 @@ The Ministering Hope project is a faith-centered initiative designed to help Chu
 
 [AI Prompt](AI-Prompts)
 
-Project Team:
+## Project Team:
+|Name|Role|
+|-----------|-----------|
+| David Sargent| Architect - BA |
+| Jordon Peterson| Lead Developer |
+| LaMar Kirby | BA - Developer |
+| Nathan | Developer |
+| Ryan | Developer |
+
+
+
