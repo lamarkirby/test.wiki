@@ -13,4 +13,4 @@
 
 ---
 
-### 🏠 [Back to Project Home](../Ministering-Hope)
+### 🏠 [Back to Project Home](../HOME)
