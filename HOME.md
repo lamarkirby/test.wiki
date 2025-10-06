@@ -18,10 +18,10 @@ The Ministering Hope project is a faith-centered initiative designed to help Chu
 | David Sargent| Architect - BA |
 | Jordon Peterson| Lead Developer |
 | LaMar Kirby | BA - Developer |
-| Nathan | Developer |
-| Ryan | Developer |
+| Nathan Taylor| Developer |
+| Ryan Neilson | Developer |
 | Daniel Robinson | Developer |
-| Brittney Mortensen | DBA |
+| Brittany Mortenson | DBA |
 
 
 
