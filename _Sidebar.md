@@ -3,7 +3,6 @@
 ## 📖 Overview
 - [Project Requirements](./Ministering-Hope)
 - [Conventions](./Conventions)
-- [Prompt Template](./Ministering-Hope-Prompt)
 
 ---
 

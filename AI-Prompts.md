@@ -1,196 +1,158 @@
-# Ministering Hope – Documentation Generation Prompt
 
-You are helping generate Markdown documentation for a project called **Ministering Hope**.
+# 🤖 AI Prompt for Generating Agile Requirements
+## Project: Ministering Hope
 
----
-
-### 🔹 PROJECT PAGE
-
-- The main project overview file is named **Ministering-Hope** (no `.md` in links).
-- It includes:
-  - A short project description
-  - A list of links to all **Epics (E1–E5)**.
-  - Each epic name links to its respective file (no `.md` extension).
+This document defines how to use AI to generate structured Agile-style requirements for the **Ministering Hope** project.  
+All requirements, epics, features, and user stories should be generated in Markdown format, with a hierarchical folder structure suitable for GitHub documentation.
 
 ---
 
-### 🔹 EPIC PAGES
-
-Each Epic file (`E1-Name`, `E2-Name`, etc.) includes:
-1. Title with epic number and name  
-2. Description (overall purpose)  
-3. List of linked **Feature pages (F#.#)**  
-4. A navigation link back to **Ministering-Hope** only  
-   - ⚠️ Do **not** include “next” navigation here, since the next epic isn’t predictable.
-
-#### Current Epics
-1. **E1 – WebApp**
-2. **E2 – Utilities**
-
-Each Epic will reside in its own GitHub folder (e.g., `/E1-WebApp/`, `/E2-Utilities/`) to allow custom sidebar files.
-
----
-
-### 🔹 FEATURE PAGES
-
-Each Feature file (`F#.#-Feature-Name`) includes:
-1. Title with Feature number and name  
-2. Description of the feature’s purpose  
-3. Acceptance Criteria list  
-4. Key Use Cases or Actions  
-5. Linked **User Stories (F#.#US#)** when available  
-6. Navigation:
-   - “⬅️ Back to E#” (the parent Epic)
-   - “➡️ Next User Story” if applicable (within the same feature)
-   - No link to other features since order is not guaranteed.
-
-#### WebApp Features
-1. Messages
-2. Attendance
-3. Housing Admin
-4. Reports
-5. User Admin
-6. Resident Entry Screen for non-imported data
-7. Orphan Membership editing
-
-#### Utilities Features
-1. Email to Volunteers (All, All within district, based on Calling within district)
-2. Extract Church Status (Web scraping)
-3. UDC - extract SO status from Sex Offenders (Web scraping)
-4. Import Resident Data from file (Generate file outside of system)
-5. Schedule Jobs
-6. Email Weekly CCC Updates to UDC
-7. BOP Daily Updates - changes for the day (Web scraping)
-
----
-
-### 🔹 USER STORY PAGES
-
-Each User Story file (`F#.#US#-ShortName`) includes:
-1. Title and unique number  
-2. Description in the “As a [role], I want to [do something], so that [goal]” format  
-3. Acceptance Criteria (numbered)  
-4. Use Cases (UC1, UC2, …)  
-5. Actors (Primary and Secondary roles)  
-6. Data/Queries or Technical Notes section (tables, filters, etc.)  
-7. Optional Wireframe Reference placeholder  
-8. Navigation:
-   - ⬅️ Back to parent Feature  
-   - No “next” link (next could vary)
-
----
-
-### 🔹 REPORT USER STORIES (under E1 → F1.4 Reports)
-
-Each of the following reports is a **User Story (F1.4US#)** under the **Reports Feature (F1.4)**.
-
-| # | Report Name |
-|--:|--------------|
-| 1 | Resident Details |
-| 2 | Action Items |
-| 3 | Attendance |
-| 4 | Attendance Summary |
-| 5 | Birthday |
-| 6 | Branch Changes |
-| 7 | Clerk-Attendance |
-| 8 | Clerk-Membership |
-| 9 | Column |
-| 10 | Ensign Status |
-| 11 | Notes |
-| 12 | Photo |
-| 13 | Reentry Action Items |
-| 14 | Reentry Letters List |
-| 15 | Reentry Planning |
-| 16 | Release Fair |
-| 17 | Release Status |
-| 18 | Weekly Update |
-| 19 | Combined Data |
-| 20 | District Directory of Users |
-| 21 | Resident Search (OffenderID, Name) |
-| 22 | Release Letter (English and Spanish) |
-
----
-
-### 🔹 WRITING STYLE
-
-- Use a **clean, LDS-aligned tone** with consistent Markdown heading levels.  
-- Use clear emoji headings (📘, 🧾, ⚙️, 👥, etc.) for readability.  
-- Keep terminology consistent (Resident, District, Reentry, Minister, etc.).  
-- Reports and data references should use standard SQL naming (camelCase or underscores).  
-
----
-
-### 🔹 NAMING CONVENTIONS
-
-| Type | File Example | Navigation |
-|------|---------------|-------------|
-| Project | `Ministering-Hope` | None |
-| Epic | `E1-WebApp` | Back to Ministering-Hope |
-| Feature | `F1.4-Reports` | Back to Epic |
-| User Story | `F1.4US1-ResidentDetails` | Back to Feature |
-
----
-
-### 🔹 GITHUB FOLDER STRUCTURE
+## 🏗️ Folder & File Structure
 
 ```
-/docs
-  /Ministering-Hope.md
-  /E1-WebApp/
-      E1-WebApp.md
-      F1.1-Messages.md
-      F1.2-Attendance.md
-      F1.3-HousingAdmin.md
-      F1.4-Reports.md
-      /Reports/
-          F1.4US1-ResidentDetails.md
-          F1.4US2-ActionItems.md
-          ...
-          F1.4US22-ReleaseLetter.md
-  /E2-Utilities/
-      E2-Utilities.md
-      F2.1-EmailToVolunteers.md
-      ...
+Ministering-Hope/
+│
+├── _sidebar.md
+├── Ministering-Hope.md
+│
+├── E1-WebApp/
+│   ├── _sidebar.md
+│   ├── E1-WebApp.md
+│   ├── F1.1-Messages.md
+│   ├── F1.2-Attendance.md
+│   ├── F1.3-HousingAdmin.md
+│   ├── F1.4-Reports.md
+│   ├── F1.5-UserAdmin.md
+│   ├── F1.6-ResidentEntryScreen.md
+│   ├── F1.7-OrphanMembershipEditing.md
+│   ├── F1.4US1-ResidentDetails.md
+│   ├── F1.4US2-ResidentAddressList.md
+│   ├── ... etc ...
+│
+└── E2-Utilities/
+    ├── _sidebar.md
+    ├── E2-Utilities.md
+    ├── F2.1-EmailVolunteers.md
+    ├── F2.2-WebScraping.md
+    ├── F2.3-DataImport.md
+    ├── ...
 ```
 
-Each Epic folder may contain a `_sidebar.md` or similar file to provide custom navigation for GitHub Pages or MkDocs.
+---
+
+## 📚 Prompt Instructions
+
+When generating Agile artifacts (epics, features, user stories, or supporting documentation), follow these conventions:
+
+### 1. Markdown Conventions
+- Use proper heading hierarchy (`#`, `##`, `###`) to separate Epics → Features → User Stories.
+- Include horizontal rules (`---`) between logical sections.
+- Use **bold** for key actions, and bullet lists for acceptance criteria.
+- Links should use **relative folder-based paths** without `.md` extension, e.g.:
+  ```markdown
+  [WebApp Epic](./E1-WebApp)
+  [Resident Details Report](./E1-WebApp/F1.4US1-ResidentDetails)
+  ```
+
+### 2. Structure Rules
+- Each **Epic** gets its own folder (`E1-WebApp`, `E2-Utilities`, etc.).  
+- Each **Feature** is a separate `.md` file inside its Epic folder.  
+- Each **User Story (US)** has its own `.md` file in the same folder as its parent Feature.
+- Sidebars (`_sidebar.md`) should exist both at the root level and within each Epic folder.
+
+### 3. Sidebar Conventions
+
+#### Root `_sidebar.md`
+```markdown
+# 🧭 Ministering Hope Navigation
+
+- [🏠 Project Home](./Ministering-Hope)
+- [E1 - WebApp](./E1-WebApp/E1-WebApp)
+- [E2 - Utilities](./E2-Utilities/E2-Utilities)
+```
+
+#### Example Epic `_sidebar.md`
+```markdown
+# 🧭 WebApp Navigation
+
+## 📘 [Epic Overview](./E1-WebApp)
+
+### ⚙️ Features
+- [Messages](./F1.1-Messages)
+- [Attendance](./F1.2-Attendance)
+- [Housing Admin](./F1.3-HousingAdmin)
+- [Reports](./F1.4-Reports)
+- [User Admin](./F1.5-UserAdmin)
+- [Resident Entry Screen](./F1.6-ResidentEntryScreen)
+- [Orphan Membership Editing](./F1.7-OrphanMembershipEditing)
 
 ---
 
-### 🔹 OPTIONAL OUTPUT FORMATS
-
-If requested:
-- Combine multiple `.md` files into a ZIP for download.
-- Maintain relative link structure (e.g., `./F1.4US1-ResidentDetails`).
-- Always provide the raw Markdown source in code blocks.
+### 🏠 [Back to Project Home](../Ministering-Hope)
+```
 
 ---
 
-### 🔹 EXAMPLE REFERENCE
+## 📖 Example Formatting
 
-You’ve already defined F1.4 and F1.4US1–US3 as the model for style, layout, and depth.  
-All subsequent features and user stories should **follow that pattern**.
+### Epic: E1 - WebApp
+```markdown
+# E1 - WebApp
+## Overview
+The WebApp Epic focuses on developing the main web-based interface for the Ministering Hope system.  
+It enables authorized users to manage residents, volunteers, attendance, reports, and communications.
 
----
-
-### 🔹 SUMMARY OF CONVENTIONS
-
-- All “Home” references point to `Ministering-Hope`.
-- Navigation only goes **back** one level (not “next” between unrelated items).
-- Use clear section headings and emoji for visual hierarchy.
-- SQL snippets are fenced with ```sql.
-- Include a “Prompt for Refinement” question at the bottom of features and user stories to encourage iteration.
-
----
-
-### ✅ READY COMMAND EXAMPLES
-
-- “Generate the project page.”  
-- “Create Epic 2.”  
-- “Generate F1.4.”  
-- “Generate F1.4US1–F1.4US3.”  
-- “Zip all F1.4US# user stories.”  
+### Features
+- [Messages](./F1.1-Messages)
+- [Attendance](./F1.2-Attendance)
+- [Housing Admin](./F1.3-HousingAdmin)
+- [Reports](./F1.4-Reports)
+- [User Admin](./F1.5-UserAdmin)
+- [Resident Entry Screen](./F1.6-ResidentEntryScreen)
+- [Orphan Membership Editing](./F1.7-OrphanMembershipEditing)
+```
 
 ---
 
-**End of Prompt**
+### Feature Example: F1.4 - Reports
+```markdown
+# F1.4 - Reports
+## Description
+This feature manages the creation and viewing of ministry-related reports.
+
+### User Stories
+- [Resident Details Report](./F1.4US1-ResidentDetails)
+- [Resident Address List](./F1.4US2-ResidentAddressList)
+- [Resident Contact Info](./F1.4US3-ResidentContactInfo)
+```
+
+---
+
+### User Story Example: F1.4US1 - Resident Details Report
+```markdown
+# F1.4US1 - Resident Details Report
+
+**As a** district clerk  
+**I want to** generate a detailed report of each resident including release data, address, phone, email, and employer  
+**So that** I can review and maintain accurate ministering and contact information.
+
+### Acceptance Criteria
+- [ ] The user can filter by district, housing type, or status.
+- [ ] The report includes resident’s release date, address, phone, email, and employer.
+- [ ] The user can export the report to PDF or CSV.
+- [ ] The system restricts access to authorized users.
+```
+
+---
+
+## 🧩 General Notes
+- Avoid placeholders like “TBD.”
+- Each new feature or story must include clear “As a / I want / So that” statements.
+- Keep all references consistent with folder names.
+- Reports should be generated as **User Stories under F1.4**.
+- Utilities features (e.g., web scraping, scheduled jobs, email updates) belong under **E2 - Utilities**.
+
+---
+
+**File Name:** `AI-Prompts.md`  
+**Purpose:** Defines AI generation rules for Ministering Hope Agile documentation.
