@@ -1,4 +1,4 @@
-# 📘 Ministering Hope
+# 📘 Ministering Hope Requirements
 
 Welcome to the **Ministering Hope** documentation project.  
 This system supports coordination, ministering, and progress tracking for residents, volunteers, and leaders engaged in reentry and community support efforts.

@@ -1,7 +1,7 @@
 # 🌿 Ministering Hope
 
 ## 📖 Overview
-- [Project Overview](./Ministering-Hope)
+- [Project Requirements](./Ministering-Hope)
 - [Conventions](./Conventions)
 - [Prompt Template](./Ministering-Hope-Prompt)
 
@@ -20,4 +20,4 @@
 
 ---
 
-### 🏠 Return to [Home](./Ministering-Hope)
+### 🏠 Return to [Home](./HOME)
