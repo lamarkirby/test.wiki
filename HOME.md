@@ -21,7 +21,7 @@ The Ministering Hope project is a faith-centered initiative designed to help Chu
 | Nathan | Developer |
 | Ryan | Developer |
 | Daniel Robinson | Developer |
-|  | DBA |
+| Brittney Mortensen | DBA |
 
 
 
