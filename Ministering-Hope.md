@@ -1,28 +1,37 @@
-# 🕊️ Ministering Hope – Project Overview
+# 📘 Ministering Hope
 
-## Project Description
-
-**Ministering Hope** is a secure, role-based web platform designed to help faith-based ministries manage their service to residents in **state and county correctional facilities**.  
-
-The system supports organizational hierarchy and structured access control, enabling leaders, clerks, and ministers to coordinate outreach, record attendance, and maintain resident information while protecting sensitive data.
-
-It provides a single, unified portal for:
-- Managing users and ministry roles (Super Admin, District Admin, Branch Clerk, Minister)  
-- Tracking resident details, release, and reentry information  
-- Logging ministry visits, attendance, and notes  
-- Generating detailed reports and summaries  
-- Accessing shared resources and facility information  
-
-By combining administrative tools and ministry activity tracking, *Ministering Hope* empowers organizations to serve effectively, maintain accurate records, and support residents’ spiritual and personal growth through reentry and beyond.
+Welcome to the **Ministering Hope** documentation project.  
+This system supports coordination, ministering, and progress tracking for residents, volunteers, and leaders engaged in reentry and community support efforts.
 
 ---
 
-## System Epics
+## 🔹 Project Overview
 
-| Epic ID | Epic Title | Description |
-|----------|-------------|-------------|
-| [E1 – User and Role Management](./E1-User-and-Role-Management) | Manage users, roles, and access hierarchy across Super Admin, District, Branch, and Minister levels. |
-| [E2 – Resident and Facility Management](./E2-Resident-and-Facility-Management) | Maintain records of residents, facilities, and their branch or district affiliations. |
-| [E3 – Ministry Activity Management](./E3-Ministry-Activity-Management) | Track attendance, visits, and notes for all ministry interactions with residents. |
-| [E4 – Reports and Analytics](./E4-Reports-and-Analytics) | Generate detailed and summary reports for ministry data, attendance, and reentry progress. |
-| [E5 – Resources, Communication, and Home Dashboard](./E5-Resources-Communication-and-Home-Dashboard) | Provide shared dashboards, facility info, and ministry resources accessible to all users. |
+The project is organized into several **Epics**, each representing a key functional area.  
+Each Epic contains related **Features** and **User Stories** that describe the capabilities of the system.
+
+---
+
+## 🧩 Epics
+
+1. [E1-WebApp](E1-WebApp) – Core application interface for residents, volunteers, and administrators.  
+2. [E2-Utilities](E2-Utilities) – Background automation, data imports, web scraping, and communication services.  
+
+---
+
+## 🔗 Navigation
+
+- 📂 Explore any Epic to view its Features and User Stories.  
+- 🏠 This file is the main project overview (`Ministering-Hope`).  
+
+---
+
+## ⚙️ Development Notes
+
+- Each Epic resides in its own folder for GitHub organization and sidebar customization.  
+- All references use relative links without the `.md` extension for compatibility with GitHub Pages and MkDocs.  
+
+---
+
+**Prompt for Refinement:**  
+Would you like to include a short mission statement or goals section at the top (e.g., *“Helping every resident return with hope and support”*)?
