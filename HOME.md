@@ -12,6 +12,8 @@ The Ministering Hope project is a faith-centered initiative designed to help Chu
 
 [AI Prompt](AI-Prompts)
 
+[[Run From remote docker]]
+
 ## Project Team:
 |Name|Role|
 |-----------|-----------|
