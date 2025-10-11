@@ -1,158 +1,94 @@
+# AI Prompts and Project Structure
 
-# 🤖 AI Prompt for Generating Agile Requirements
-## Project: Ministering Hope
+## 📘 Project: Ministering Hope
 
-This document defines how to use AI to generate structured Agile-style requirements for the **Ministering Hope** project.  
-All requirements, epics, features, and user stories should be generated in Markdown format, with a hierarchical folder structure suitable for GitHub documentation.
+This document defines the **epic**, **feature**, and **user story** structure for the *Ministering Hope* project, following the numbering convention:
 
----
+- **E#** – Epic
+- **F#.#** – Feature
+- **U#.#.#** – User Story
 
-## 🏗️ Folder & File Structure
-
-```
-Ministering-Hope/
-│
-├── _sidebar.md
-├── Ministering-Hope.md
-│
-├── E1-WebApp/
-│   ├── _sidebar.md
-│   ├── E1-WebApp.md
-│   ├── F1.1-Messages.md
-│   ├── F1.2-Attendance.md
-│   ├── F1.3-HousingAdmin.md
-│   ├── F1.4-Reports.md
-│   ├── F1.5-UserAdmin.md
-│   ├── F1.6-ResidentEntryScreen.md
-│   ├── F1.7-OrphanMembershipEditing.md
-│   ├── F1.4US1-ResidentDetails.md
-│   ├── F1.4US2-ResidentAddressList.md
-│   ├── ... etc ...
-│
-└── E2-Utilities/
-    ├── _sidebar.md
-    ├── E2-Utilities.md
-    ├── F2.1-EmailVolunteers.md
-    ├── F2.2-WebScraping.md
-    ├── F2.3-DataImport.md
-    ├── ...
-```
+All Epics are subpages of the main **Ministering Hope Project Page**. Features are subpages of their respective Epic, and User Stories are subpages of their Feature.
 
 ---
 
-## 📚 Prompt Instructions
+## 🧩 E1 – WebApp
 
-When generating Agile artifacts (epics, features, user stories, or supporting documentation), follow these conventions:
+### **Features**
 
-### 1. Markdown Conventions
-- Use proper heading hierarchy (`#`, `##`, `###`) to separate Epics → Features → User Stories.
-- Include horizontal rules (`---`) between logical sections.
-- Use **bold** for key actions, and bullet lists for acceptance criteria.
-- Links should use **relative folder-based paths** without `.md` extension, e.g.:
-  ```markdown
-  [WebApp Epic](./E1-WebApp)
-  [Resident Details Report](./E1-WebApp/F1.4US1-ResidentDetails)
-  ```
+#### **F1.1 – User Entry Screens**
+- **U1.1.1** – Messages  
+- **U1.1.2** – Resident Entry Screen for Non-imported Data  
+- **U1.1.3** – Attendance  
+- **U1.1.4** – Orphan Memberships  
 
-### 2. Structure Rules
-- Each **Epic** gets its own folder (`E1-WebApp`, `E2-Utilities`, etc.).  
-- Each **Feature** is a separate `.md` file inside its Epic folder.  
-- Each **User Story (US)** has its own `.md` file in the same folder as its parent Feature.
-- Sidebars (`_sidebar.md`) should exist both at the root level and within each Epic folder.
+#### **F1.2 – Admin Screens**
+- **U1.2.1** – User Admin  
+- **U1.2.2** – Housing Admin  
+- **U1.2.3** – District Admin  
+- **U1.2.4** – Branch Admin  
+- **U1.2.5** – Orphan Memberships (moved from U1.1.4)  
 
-### 3. Sidebar Conventions
-
-#### Root `_sidebar.md`
-```markdown
-# 🧭 Ministering Hope Navigation
-
-- [🏠 Project Home](./Ministering-Hope)
-- [E1 - WebApp](./E1-WebApp/E1-WebApp)
-- [E2 - Utilities](./E2-Utilities/E2-Utilities)
-```
-
-#### Example Epic `_sidebar.md`
-```markdown
-# 🧭 WebApp Navigation
-
-## 📘 [Epic Overview](./E1-WebApp)
-
-### ⚙️ Features
-- [Messages](./F1.1-Messages)
-- [Attendance](./F1.2-Attendance)
-- [Housing Admin](./F1.3-HousingAdmin)
-- [Reports](./F1.4-Reports)
-- [User Admin](./F1.5-UserAdmin)
-- [Resident Entry Screen](./F1.6-ResidentEntryScreen)
-- [Orphan Membership Editing](./F1.7-OrphanMembershipEditing)
+#### **F1.4 – Reports**
+| User Story ID | Title |
+|----------------|--------|
+| **U1.4.1** | Resident Details |
+| **U1.4.2** | Action Items |
+| **U1.4.3** | Attendance |
+| **U1.4.4** | Attendance Summary |
+| **U1.4.5** | Birthday |
+| **U1.4.6** | Branch Changes |
+| **U1.4.7** | Clerk-Attendance |
+| **U1.4.8** | Clerk-Membership |
+| **U1.4.9** | Column |
+| **U1.4.10** | Ensign Status |
+| **U1.4.11** | Notes |
+| **U1.4.12** | Photo |
+| **U1.4.13** | Reentry Action Items |
+| **U1.4.14** | Reentry Letters List |
+| **U1.4.15** | Reentry Planning |
+| **U1.4.16** | Release Fair |
+| **U1.4.17** | Release Status |
+| **U1.4.18** | Weekly Update |
+| **U1.4.19** | Combined Data |
+| **U1.4.20** | District Directory of Users |
+| **U1.4.21** | Resident Search (OffenderID, Name) |
+| **U1.4.22** | Release Letter (English and Spanish) |
 
 ---
 
-### 🏠 [Back to Project Home](../Ministering-Hope)
-```
+## 🧩 E2 – Utilities
+
+### **Features**
+
+#### **F2.1 – System**
+- **U2.1.1** – Email Automation  
+- **U2.1.2** – Data Import  
+- **U2.1.3** – Extract Church Status  
+
+#### **F2.2 – Statistics**
+*(No user stories yet)*  
+
+#### **F2.3 – Utah**
+- **U2.3.1** – Weekly CCC Updates to UDC (WebScraper)  
+- **U2.3.2** – Daily BOP Updates (WebScraper)  
+
+#### **F2.4 – Arizona**
+- **U2.4.1** – Weekly Update AZDC (WebScraper)  
+- **U2.4.2** – Weekly Update County Jail (WebScraper)  
 
 ---
 
-## 📖 Example Formatting
+### ✅ Structure Summary
 
-### Epic: E1 - WebApp
-```markdown
-# E1 - WebApp
-## Overview
-The WebApp Epic focuses on developing the main web-based interface for the Ministering Hope system.  
-It enables authorized users to manage residents, volunteers, attendance, reports, and communications.
-
-### Features
-- [Messages](./F1.1-Messages)
-- [Attendance](./F1.2-Attendance)
-- [Housing Admin](./F1.3-HousingAdmin)
-- [Reports](./F1.4-Reports)
-- [User Admin](./F1.5-UserAdmin)
-- [Resident Entry Screen](./F1.6-ResidentEntryScreen)
-- [Orphan Membership Editing](./F1.7-OrphanMembershipEditing)
-```
+| Epic | Feature | User Stories |
+|------|----------|---------------|
+| **E1 – WebApp** | User Entry Screens, Admin Screens, Reports | Resident Entry, Admin Tools, Reports Suite |
+| **E2 – Utilities** | System, Statistics, Utah, Arizona | Email Automation, Data Import, WebScrapers |
 
 ---
 
-### Feature Example: F1.4 - Reports
-```markdown
-# F1.4 - Reports
-## Description
-This feature manages the creation and viewing of ministry-related reports.
-
-### User Stories
-- [Resident Details Report](./F1.4US1-ResidentDetails)
-- [Resident Address List](./F1.4US2-ResidentAddressList)
-- [Resident Contact Info](./F1.4US3-ResidentContactInfo)
-```
-
----
-
-### User Story Example: F1.4US1 - Resident Details Report
-```markdown
-# F1.4US1 - Resident Details Report
-
-**As a** district clerk  
-**I want to** generate a detailed report of each resident including release data, address, phone, email, and employer  
-**So that** I can review and maintain accurate ministering and contact information.
-
-### Acceptance Criteria
-- [ ] The user can filter by district, housing type, or status.
-- [ ] The report includes resident’s release date, address, phone, email, and employer.
-- [ ] The user can export the report to PDF or CSV.
-- [ ] The system restricts access to authorized users.
-```
-
----
-
-## 🧩 General Notes
-- Avoid placeholders like “TBD.”
-- Each new feature or story must include clear “As a / I want / So that” statements.
-- Keep all references consistent with folder names.
-- Reports should be generated as **User Stories under F1.4**.
-- Utilities features (e.g., web scraping, scheduled jobs, email updates) belong under **E2 - Utilities**.
-
----
-
-**File Name:** `AI-Prompts.md`  
-**Purpose:** Defines AI generation rules for Ministering Hope Agile documentation.
+### Notes
+- Each Epic, Feature, and User Story should be linked in GitLab as nested pages.
+- User Story IDs follow `U#.#.#` and remain consistent across system documentation, commits, and issue tracking.
+- No folders are used in GitLab — all relationships are through subpage hierarchy.
